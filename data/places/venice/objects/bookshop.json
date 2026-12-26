@@ -1,0 +1,4 @@
+{
+  "id": "bookshop",
+  "slots": [{"x": 0, "y": 0, "facing": 1, "seat": true, "indoor": true, "actions": ["read"]}]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "kyoto",
+ "name": "교토",
+ "nameEn": "KYOTO",
+ "cake": 300,
+ "floor": 300,
+ "surface": "wet",
+ "snow": false,
+ "times": [
+  "night"
+ ],
+ "people": [
+  "traveler",
+  "kyo_lady",
+  "kyo_man",
+  "kyo_kid"
+ ],
+ "objects": [
+  {
+   "use": "lane",
+   "x": 0
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "path",
+   "x": 60
+  }
+ ],
+ "passers": {
+  "people": [
+   "pass_hat",
+   "pass_long",
+   "pass_bun"
+  ],
+  "every": [
+   14,
+   45
+  ]
+ },
+ "petals": [
+  128,
+  240,
+  90,
+  80
+ ],
+ "wetStreet": true,
+ "water": {
+  "y": 302,
+  "tint": "4a4468"
+ },
+ "scene": "petal,dango",
+ "movers": [],
+ "showers": 0.25,
+ "blossom": [
+  126,
+  206,
+  208,
+  256
+ ],
+ "mirror": 0.42,
+ "mascot": {
+  "layer": "walk",
+  "frames": 2,
+  "fps": 1.6,
+  "speed": 9,
+  "stop": 60,
+  "stay": 60,
+  "from": "left"
+ },
+ "country": "일본",
+ "countryEn": "JAPAN"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "campfire",
+  "sprite": {"image": "campfire", "at": [-6, -3]},
+  "offLights": [[0, -3, 34, 0.45]],
+  "lights": [[0, -5, 92, 1]],
+  "off": {"image": "campfire_off", "at": [-6, -3]},
+  "tags": ["fire"],
+  "effects": [{"kind": "fire", "at": [0, 0]}],
+  "lightsOut": 4,
+  "slots": [{"x": -54, "y": 0, "facing": 1, "actions": ["dance"]}, {"x": 38, "y": 0, "facing": -1, "actions": ["dance"]}]
+}

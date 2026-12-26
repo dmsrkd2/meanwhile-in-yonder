@@ -1,0 +1,51 @@
+{
+ "id": "garden",
+ "slots": [
+  {
+   "x": 0,
+   "y": 0,
+   "facing": -1,
+   "actions": [
+    "smell"
+   ]
+  },
+  {
+   "x": 164,
+   "y": 0,
+   "facing": -1,
+   "actions": [
+    "smell"
+   ]
+  },
+  {
+   "x": 196,
+   "y": 0,
+   "facing": -1,
+   "seat": true,
+   "actions": [
+    "nap",
+    "read"
+   ]
+  },
+  {
+   "x": 240,
+   "y": 0,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "read",
+    "guitar",
+    "nap"
+   ]
+  },
+  {
+   "x": -40,
+   "y": 0,
+   "spread": 40,
+   "actions": [
+    "gaze",
+    "dance"
+   ]
+  }
+ ]
+}

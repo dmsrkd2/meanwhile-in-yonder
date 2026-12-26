@@ -1,0 +1,13 @@
+{
+  "id": "persimmon",
+  "slots": [
+    {
+      "x": -12,
+      "y": 0,
+      "facing": 1,
+      "actions": [
+        "pick"
+      ]
+    }
+  ]
+}

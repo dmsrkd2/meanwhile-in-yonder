@@ -1,0 +1,14 @@
+{
+ "id": "lanterns",
+ "sprite": {
+  "image": "lanterns",
+  "at": [
+   0,
+   -10
+  ]
+ },
+ "tags": [
+  "lanterns"
+ ],
+ "width": 13
+}

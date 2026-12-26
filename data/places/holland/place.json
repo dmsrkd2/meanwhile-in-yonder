@@ -1,0 +1,114 @@
+{
+ "id": "holland",
+ "name": "킨더다이크",
+ "nameEn": "KINDERDIJK",
+ "cake": 300,
+ "opens": 14,
+ "floor": 300,
+ "surface": "stone",
+ "snow": false,
+ "hour": 13,
+ "times": [
+  "day"
+ ],
+ "people": [
+  "traveler",
+  "nl_girl",
+  "nl_man",
+  "nl_kid"
+ ],
+ "passers": {
+  "people": [
+   "pass_long",
+   "pass_bun"
+  ],
+  "every": [
+   40,
+   120
+  ]
+ },
+ "light": {
+  "day": 0.2
+ },
+ "objects": [
+  {
+   "use": "garden",
+   "x": 152
+  },
+  {
+   "use": "bike",
+   "x": 214
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "path",
+   "x": 100
+  }
+ ],
+ "mills": [
+  [
+   214,
+   218,
+   0.5,
+   0.5,
+   1,
+   24
+  ],
+  [
+   300,
+   222,
+   0.42,
+   0.2,
+   1,
+   24
+  ],
+  [
+   404,
+   215,
+   0.56,
+   0.9,
+   1,
+   24
+  ],
+  [
+   78,
+   218,
+   1.55,
+   0.42,
+   0,
+   30
+  ]
+ ],
+ "water": {
+  "y": 305,
+  "tint": "4a94c8",
+  "glint": "d8f0fa"
+ },
+ "movers": [
+  {
+   "image": "ducks",
+   "layer": "water",
+   "y": 316,
+   "speed": 5,
+   "every": [
+    15,
+    70
+   ],
+   "bob": 0.5
+  }
+ ],
+ "scene": "bike",
+ "mascot": {
+  "layer": "walk",
+  "frames": 4,
+  "fps": 2.4,
+  "speed": 9,
+  "stop": 250,
+  "stay": 14
+ },
+ "country": "네덜란드",
+ "countryEn": "NETHERLANDS"
+}

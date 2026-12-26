@@ -1,0 +1,52 @@
+{
+ "id": "balloon",
+ "layer": "air",
+ "width": 23,
+ "sprite": {
+  "image": "balloon",
+  "at": [
+   -23,
+   -101
+  ]
+ },
+ "front": {
+  "image": "basket",
+  "at": [
+   0,
+   -9
+  ]
+ },
+ "motion": {
+  "rise": 116,
+  "travel": 1,
+  "stopMin": 3,
+  "stopMax": 5,
+  "driver": false,
+  "waits": true
+ },
+ "deck": [
+  0,
+  23,
+  -6,
+  26,
+  -7
+ ],
+ "slots": [
+  {
+   "x": 8,
+   "y": 0,
+   "actions": [
+    "board"
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "burner",
+   "at": [
+    11,
+    -22
+   ]
+  }
+ ]
+}

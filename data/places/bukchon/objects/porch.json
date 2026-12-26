@@ -1,0 +1,26 @@
+{
+ "id": "porch",
+ "slots": [
+  {
+   "x": 20,
+   "y": -4,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "tea",
+    "read"
+   ]
+  },
+  {
+   "x": 46,
+   "y": -4,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "tea",
+    "nap",
+    "read"
+   ]
+  }
+ ]
+}

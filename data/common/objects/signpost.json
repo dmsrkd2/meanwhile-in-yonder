@@ -1,0 +1,5 @@
+{
+  "id": "signpost",
+  "sprite": {"image": "signpost", "at": [-8, -20]},
+  "tags": ["menu"]
+}

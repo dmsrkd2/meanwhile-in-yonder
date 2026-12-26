@@ -1,0 +1,143 @@
+{
+ "id": "santorini",
+ "name": "산토리니",
+ "nameEn": "SANTORINI",
+ "cake": 300,
+ "opens": 12,
+ "floor": 295,
+ "surface": "stone",
+ "snow": false,
+ "times": [
+  "dawn",
+  "day",
+  "dusk",
+  "night"
+ ],
+ "people": [
+  "traveler",
+  "san_fisher",
+  "san_granny",
+  "san_girl"
+ ],
+ "objects": [
+  {
+   "use": "clothesline",
+   "x": 44
+  },
+  {
+   "use": "taverna",
+   "x": 104
+  },
+  {
+   "use": "taverna",
+   "x": 142
+  },
+  {
+   "use": "seat",
+   "x": 210
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "mole",
+   "x": 396
+  },
+  {
+   "use": "path",
+   "x": 30
+  }
+ ],
+ "passers": {
+  "people": [
+   "pass_hat",
+   "pass_long"
+  ],
+  "every": [
+   50,
+   140
+  ]
+ },
+ "pigeons": [
+  236,
+  264,
+  3
+ ],
+ "birdColor": [
+  "f4f6f8",
+  "a8b4c4"
+ ],
+ "water": {
+  "y": 300,
+  "tint": "2f86bc",
+  "glint": "d8f4fa",
+  "tints": {
+   "dawn": "7a78a4",
+   "day": "2f86bc",
+   "dusk": "4c4a86",
+   "night": "161e48"
+  },
+  "glints": {
+   "dawn": "ffe4d0",
+   "dusk": "ffd0a0",
+   "night": "8c9cd0"
+  }
+ },
+ "movers": [
+  {
+   "image": "sail",
+   "layer": "far",
+   "y": 268,
+   "speed": 3,
+   "every": [
+    8,
+    70
+   ],
+   "bob": 0.7
+  },
+  {
+   "image": "donkey",
+   "layer": "walk",
+   "speed": 9,
+   "every": [
+    50,
+    180
+   ],
+   "frames": 2
+  }
+ ],
+ "eggs": {
+  "cats": [
+   304,
+   12.5
+  ]
+ },
+ "scene": "cat",
+ "strays": [
+  0,
+  1
+ ],
+ "clock": true,
+ "light": {
+  "dawn": 0.4,
+  "day": 0.2,
+  "dusk": 0.6,
+  "night": 0.8
+ },
+ "bell": [
+  200,
+  243
+ ],
+ "mascot": {
+  "layer": "walk",
+  "frames": 2,
+  "fps": 1,
+  "speed": 9,
+  "stop": 226,
+  "stay": 60,
+  "from": "right"
+ },
+ "country": "그리스",
+ "countryEn": "GREECE"
+}

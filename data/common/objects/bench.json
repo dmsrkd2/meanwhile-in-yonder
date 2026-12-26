@@ -1,0 +1,9 @@
+{
+  "id": "bench",
+  "sprite": {"image": "bench", "at": [0, -3]},
+  "width": 22,
+  "slots": [
+    {"x": 2, "y": -2, "facing": 1, "seat": true, "actions": ["read", "warm", "doze"]},
+    {"x": 12, "y": -2, "facing": 1, "seat": true, "actions": ["read", "warm", "doze", "guitar"]}
+  ]
+}

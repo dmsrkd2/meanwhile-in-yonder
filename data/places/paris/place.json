@@ -1,0 +1,147 @@
+{
+ "id": "paris",
+ "name": "파리",
+ "nameEn": "PARIS",
+ "cake": 345,
+ "floor": 295,
+ "surface": "stone",
+ "snow": false,
+ "times": [
+  "dawn",
+  "day",
+  "dusk",
+  "night"
+ ],
+ "people": [
+  "traveler",
+  "par_painter",
+  "par_lady",
+  "par_waiter"
+ ],
+ "objects": [
+  {
+   "use": "cafe",
+   "x": 56
+  },
+  {
+   "use": "cafe",
+   "x": 93
+  },
+  {
+   "use": "lamp",
+   "x": 182
+  },
+  {
+   "use": "bookstall",
+   "x": 190
+  },
+  {
+   "use": "bookstall",
+   "x": 230
+  },
+  {
+   "use": "lamp",
+   "x": 270
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "easel",
+   "x": 318
+  },
+  {
+   "use": "seat",
+   "x": 372
+  },
+  {
+   "use": "lamp",
+   "x": 364
+  },
+  {
+   "use": "lamp",
+   "x": 438
+  },
+  {
+   "use": "path",
+   "x": 128
+  }
+ ],
+ "passers": {
+  "people": [
+   "pass_hat",
+   "pass_long",
+   "pass_bun"
+  ],
+  "every": [
+   20,
+   65
+  ]
+ },
+ "pigeons": [
+  134,
+  172,
+  4
+ ],
+ "light": {
+  "dawn": 0.5,
+  "day": 0.2,
+  "dusk": 0.8,
+  "night": 0.9
+ },
+ "water": {
+  "y": 300,
+  "tint": "3a3a68",
+  "tints": {
+   "dawn": "6a7a98",
+   "day": "5c8ca4",
+   "dusk": "3a3a68",
+   "night": "1a1e44"
+  }
+ },
+ "awning": [
+  52,
+  126,
+  -20
+ ],
+ "movers": [
+  {
+   "image": "bateau",
+   "layer": "water",
+   "y": 317,
+   "speed": 8,
+   "every": [
+    25,
+    120
+   ],
+   "bob": 0.6
+  }
+ ],
+ "eggs": {
+  "couple": [
+   396,
+   407
+  ],
+  "star": true
+ },
+ "scene": "baguette",
+ "clock": true,
+ "mascot": {
+  "layer": "walk",
+  "frames": 2,
+  "fps": 1.2,
+  "speed": 9,
+  "stop": 338,
+  "stay": 60,
+  "from": "right"
+ },
+ "tower": [
+  344,
+  136,
+  284,
+  33
+ ],
+ "country": "프랑스",
+ "countryEn": "FRANCE"
+}

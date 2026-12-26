@@ -1,0 +1,54 @@
+{
+ "id": "bike",
+ "layer": "ride",
+ "width": 33,
+ "sprite": {
+  "image": "bike",
+  "at": [
+   0,
+   -16
+  ],
+  "frames": 2
+ },
+ "front": {
+  "image": "bikebasket",
+  "at": [
+   22,
+   -15
+  ]
+ },
+ "motion": {
+  "travel": 44,
+  "stopMin": 2,
+  "stopMax": 4,
+  "awayMin": 6,
+  "awayMax": 14,
+  "driver": false,
+  "waits": true
+ },
+ "deck": [
+  0,
+  30,
+  -10,
+  22
+ ],
+ "seats": [
+  [
+   3,
+   -8
+  ],
+  [
+   21,
+   -12
+  ]
+ ],
+ "slots": [
+  {
+   "x": 6,
+   "y": 0,
+   "actions": [
+    "board"
+   ]
+  }
+ ]
+}

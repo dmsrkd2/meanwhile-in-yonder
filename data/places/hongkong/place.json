@@ -1,0 +1,206 @@
+{
+ "id": "hongkong",
+ "name": "홍콩",
+ "nameEn": "HONG KONG",
+ "cake": 300,
+ "opens": 4,
+ "floor": 300,
+ "surface": "wet",
+ "snow": false,
+ "times": [
+  "night"
+ ],
+ "people": [
+  "traveler",
+  "hk_lady",
+  "hk_man",
+  "hk_kid"
+ ],
+ "passers": {
+  "people": [
+   "pass_hat",
+   "pass_long",
+   "pass_bun"
+  ],
+  "every": [
+   8,
+   30
+  ]
+ },
+ "strays": [
+  1
+ ],
+ "objects": [
+  {
+   "use": "stall",
+   "x": 50
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "pier",
+   "x": 312
+  },
+  {
+   "use": "path",
+   "x": 30
+  },
+  {
+   "use": "tram",
+   "x": 176,
+   "y": 16
+  }
+ ],
+ "light": {
+  "night": 0.8
+ },
+ "wetStreet": true,
+ "water": {
+  "y": 302,
+  "tint": "1c1c44"
+ },
+ "clips": [
+  {
+   "image": "noodles",
+   "at": [
+    160,
+    170
+   ],
+   "frames": 8,
+   "tap": 8,
+   "fps": 7
+  },
+  {
+   "image": "teapot",
+   "at": [
+    224,
+    246
+   ],
+   "frames": 8,
+   "tap": 8,
+   "fps": 7
+  },
+  {
+   "image": "goldfish",
+   "at": [
+    40,
+    190
+   ],
+   "frames": 24,
+   "tap": 16,
+   "fps": 6
+  },
+  {
+   "image": "broken",
+   "at": [
+    204,
+    212
+   ],
+   "frames": 12,
+   "tap": 1,
+   "fps": 7,
+   "stay": 900
+  },
+  {
+   "image": "marquee",
+   "at": [
+    0,
+    237
+   ],
+   "frames": 3,
+   "tap": 0,
+   "fps": 5
+  },
+  {
+   "image": "icc",
+   "at": [
+    428,
+    166
+   ],
+   "frames": 32,
+   "tap": 0,
+   "fps": 2.6
+  },
+  {
+   "image": "wheel",
+   "at": [
+    381,
+    223
+   ],
+   "frames": 24,
+   "tap": 0,
+   "fps": 4.4
+  }
+ ],
+ "lasers": [
+  [
+   436,
+   168,
+   "70ffd0"
+  ],
+  [
+   330,
+   241,
+   "a080ff"
+  ],
+  [
+   290,
+   241,
+   "70c8ff"
+  ],
+  [
+   386,
+   241,
+   "ff80c8"
+  ]
+ ],
+ "movers": [
+  {
+   "image": "junk",
+   "layer": "far",
+   "y": 278,
+   "speed": 3,
+   "every": [
+    10,
+    60
+   ],
+   "bob": 0.5
+  },
+  {
+   "image": "ferry",
+   "layer": "far",
+   "y": 286,
+   "speed": 7,
+   "every": [
+    6,
+    40
+   ],
+   "bob": 0.5
+  },
+  {
+   "image": "guest",
+   "layer": "walk",
+   "speed": 11,
+   "every": [
+    900,
+    900
+   ],
+   "frames": 2,
+   "rare": true,
+   "season": "seollal",
+   "label": "LION DANCE"
+  }
+ ],
+ "scene": "tram",
+ "mascot": {
+  "layer": "pop",
+  "frames": 2,
+  "fps": 2.5,
+  "stop": 108,
+  "stay": 50
+ },
+ "country": "중국 특별행정구",
+ "countryEn": "SAR CHINA"
+}

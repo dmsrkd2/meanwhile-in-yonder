@@ -1,0 +1,60 @@
+{
+ "id": "street",
+ "slots": [
+  {
+   "x": 66,
+   "y": 0,
+   "facing": 1,
+   "actions": [
+    "guitar",
+    "gaze"
+   ]
+  },
+  {
+   "x": 153,
+   "y": -4,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "read",
+    "tea"
+   ]
+  },
+  {
+   "x": 163,
+   "y": -4,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "read",
+    "tea",
+    "nap"
+   ]
+  },
+  {
+   "x": 446,
+   "y": 0,
+   "facing": -1,
+   "actions": [
+    "browse"
+   ]
+  },
+  {
+   "x": 330,
+   "y": 0,
+   "facing": 1,
+   "actions": [
+    "puddle"
+   ]
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "spread": 40,
+   "actions": [
+    "gaze",
+    "dance"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "bukchon",
+ "name": "서울",
+ "nameEn": "SEOUL",
+ "cake": 300,
+ "opens": 8,
+ "floor": 300,
+ "surface": "leaves",
+ "snow": false,
+ "times": [
+  "dawn",
+  "day",
+  "dusk",
+  "night"
+ ],
+ "people": [
+  "traveler",
+  "buk_granny",
+  "buk_man",
+  "buk_kid"
+ ],
+ "objects": [
+  {
+   "use": "porch",
+   "x": 0
+  },
+  {
+   "use": "yard",
+   "x": 60
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "persimmon",
+   "x": 416
+  },
+  {
+   "use": "porch",
+   "x": 372
+  },
+  {
+   "use": "path",
+   "x": 60
+  }
+ ],
+ "passers": {
+  "people": [
+   "pass_gat",
+   "pass_hanbok",
+   "pass_hat",
+   "pass_bun"
+  ],
+  "every": [
+   24,
+   75
+  ]
+ },
+ "pigeons": [
+  226,
+  256,
+  3
+ ],
+ "birdColor": [
+  "2a2c3c",
+  "f4f2ee"
+ ],
+ "leaves": {
+  "pile": 118,
+  "clear": [
+   40,
+   230
+  ],
+  "tree": [
+   98,
+   166,
+   196,
+   236
+  ],
+  "colors": [
+   "f2c63c",
+   "fce27c",
+   "d89c2c",
+   "e8b03c"
+  ],
+  "start": [
+   90,
+   190
+  ]
+ },
+ "eggs": {
+  "tiger": [
+   329,
+   287
+  ]
+ },
+ "scene": "gat",
+ "movers": [],
+ "clock": true,
+ "light": {
+  "dawn": 0.4,
+  "day": 0.2,
+  "dusk": 0.6,
+  "night": 0.8
+ },
+ "mascot": {
+  "layer": "walk",
+  "frames": 2,
+  "fps": 1.6,
+  "speed": 7,
+  "stop": 232,
+  "stay": 40,
+  "from": "right"
+ },
+ "country": "한국",
+ "countryEn": "KOREA",
+ "fruit": [
+  404,
+  226,
+  458,
+  260
+ ]
+}

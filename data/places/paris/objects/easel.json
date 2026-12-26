@@ -1,0 +1,21 @@
+{
+  "id": "easel",
+  "sprite": {
+    "image": "easel",
+    "at": [
+      0,
+      -14
+    ]
+  },
+  "width": 11,
+  "slots": [
+    {
+      "x": -9,
+      "y": 0,
+      "facing": 1,
+      "actions": [
+        "paint"
+      ]
+    }
+  ]
+}

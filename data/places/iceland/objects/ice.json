@@ -1,0 +1,21 @@
+{
+ "id": "ice",
+ "slots": [
+  {
+   "x": 60,
+   "y": 0,
+   "spread": 330,
+   "actions": [
+    "skate"
+   ]
+  },
+  {
+   "x": 70,
+   "y": 0,
+   "spread": 330,
+   "actions": [
+    "skate"
+   ]
+  }
+ ]
+}

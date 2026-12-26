@@ -1,0 +1,53 @@
+{
+ "id": "gondola",
+ "sprite": {
+  "image": "gondola",
+  "at": [
+   0,
+   -15
+  ]
+ },
+ "layer": "water",
+ "motion": {
+  "travel": 12,
+  "bob": 0.8,
+  "stopMin": 35,
+  "stopMax": 80,
+  "awayMin": 8,
+  "awayMax": 25
+ },
+ "slots": [
+  {
+   "x": 6,
+   "y": -4,
+   "facing": 1,
+   "actions": [
+    "row"
+   ]
+  },
+  {
+   "x": 23,
+   "y": -3,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "ride"
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "lantern",
+   "at": [
+    42,
+    -9
+   ]
+  }
+ ],
+ "deck": [
+  13,
+  36,
+  -3,
+  20
+ ]
+}

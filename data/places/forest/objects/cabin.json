@@ -1,0 +1,11 @@
+{
+  "id": "cabin",
+  "sprite": {"image": "cabin", "at": [-3, -49]},
+  "glow": {"image": "cabin_glow", "at": [19, -19]},
+  "lights": [[15, -10, 42, 0.85], [34, -13, 22, 0.5]],
+  "off": {"image": "cabin_off", "at": [-3, -49]},
+  "lightsOut": 5,
+  "home": 16,
+  "effects": [{"kind": "smoke", "at": [42, -46]}],
+  "slots": [{"x": 14, "y": -1, "facing": 1, "seat": true, "indoor": true, "actions": ["read"]}]
+}

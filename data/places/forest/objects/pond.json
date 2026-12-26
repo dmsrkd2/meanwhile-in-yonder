@@ -1,0 +1,6 @@
+{
+  "id": "pond",
+  "sprite": {"image": "pond", "at": [-19, 2]},
+  "layer": "front",
+  "slots": [{"x": -26, "y": 1, "facing": 1, "seat": true, "actions": ["fish"]}]
+}

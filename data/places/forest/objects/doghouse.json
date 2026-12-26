@@ -1,0 +1,19 @@
+{
+ "id": "doghouse",
+ "tags": [
+  "kennel"
+ ],
+ "sprite": {
+  "image": "doghouse",
+  "at": [
+   -4,
+   -27
+  ]
+ },
+ "width": 24,
+ "kennel": [
+  7,
+  17,
+  9
+ ]
+}

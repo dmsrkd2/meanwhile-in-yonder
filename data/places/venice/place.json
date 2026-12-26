@@ -1,0 +1,129 @@
+{
+ "id": "venice",
+ "name": "베네치아",
+ "nameEn": "VENICE",
+ "cake": 241,
+ "opens": 2,
+ "floor": 295,
+ "snow": false,
+ "times": [
+  "night"
+ ],
+ "people": [
+  "traveler",
+  "gondolier",
+  "brim",
+  "goggles",
+  "phones",
+  "bun"
+ ],
+ "objects": [
+  {
+   "use": "bookshop",
+   "x": 88
+  },
+  {
+   "use": "boatyard",
+   "x": 141
+  },
+  {
+   "use": "lamp",
+   "x": 182
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "bench",
+   "x": 202
+  },
+  {
+   "use": "campfire",
+   "x": 236
+  },
+  {
+   "use": "bench",
+   "x": 250,
+   "flip": true
+  },
+  {
+   "use": "lamp",
+   "x": 298
+  },
+  {
+   "use": "path",
+   "x": 40
+  },
+  {
+   "use": "gondola",
+   "x": 384,
+   "y": 17
+  }
+ ],
+ "bumps": [
+  {
+   "from": 306,
+   "to": 371,
+   "rise": 13
+  }
+ ],
+ "front": "front",
+ "light": {
+  "night": 0.72
+ },
+ "water": {
+  "y": 300,
+  "tint": "2a3560"
+ },
+ "surface": "stone",
+ "passers": {
+  "people": [
+   "pass_hat",
+   "pass_long",
+   "pass_bun"
+  ],
+  "every": [
+   25,
+   80
+  ]
+ },
+ "pigeons": [
+  104,
+  133,
+  5
+ ],
+ "eggs": {
+  "paperBoat": true
+ },
+ "scene": "boat",
+ "strays": [
+  2
+ ],
+ "movers": [
+  {
+   "image": "guest",
+   "layer": "water",
+   "speed": 5,
+   "every": [
+    900,
+    900
+   ],
+   "frames": 1,
+   "rare": true,
+   "y": 316,
+   "label": "SWAN"
+  }
+ ],
+ "mascot": {
+  "layer": "walk",
+  "frames": 2,
+  "fps": 2,
+  "speed": 9,
+  "stop": 148,
+  "stay": 50,
+  "from": "left"
+ },
+ "country": "이탈리아",
+ "countryEn": "ITALY"
+}

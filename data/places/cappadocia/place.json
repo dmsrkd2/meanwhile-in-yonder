@@ -1,0 +1,232 @@
+{
+ "id": "cappadocia",
+ "name": "카파도키아",
+ "nameEn": "CAPPADOCIA",
+ "cake": 300,
+ "opens": 18,
+ "floor": 300,
+ "surface": "stone",
+ "snow": false,
+ "hour": 6.8,
+ "times": [
+  "dawn"
+ ],
+ "people": [
+  "traveler",
+  "cap_man",
+  "cap_lady",
+  "cap_kid"
+ ],
+ "passers": {
+  "people": [
+   "pass_hat",
+   "pass_long",
+   "pass_bun"
+  ],
+  "every": [
+   30,
+   90
+  ]
+ },
+ "light": {
+  "dawn": 0.5
+ },
+ "objects": [
+  {
+   "use": "carpets",
+   "x": 140
+  },
+  {
+   "use": "balloon",
+   "x": 236
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "path",
+   "x": 60
+  }
+ ],
+ "floats": [
+  {
+   "image": "far0",
+   "at": [
+    31,
+    153
+   ],
+   "sway": 4.3,
+   "period": 60
+  },
+  {
+   "image": "far1",
+   "at": [
+    86,
+    192
+   ],
+   "sway": 3.25,
+   "period": 67
+  },
+  {
+   "image": "far2",
+   "at": [
+    119,
+    147
+   ],
+   "sway": 3.5999999999999996,
+   "period": 74
+  },
+  {
+   "image": "far3",
+   "at": [
+    145,
+    215
+   ],
+   "sway": 2.9,
+   "period": 81
+  },
+  {
+   "image": "far4",
+   "at": [
+    176,
+    170
+   ],
+   "sway": 3.9499999999999997,
+   "period": 88
+  },
+  {
+   "image": "far5",
+   "at": [
+    286,
+    142
+   ],
+   "sway": 4.65,
+   "period": 95
+  },
+  {
+   "image": "far6",
+   "at": [
+    316,
+    200
+   ],
+   "sway": 3.25,
+   "period": 102
+  },
+  {
+   "image": "far7",
+   "at": [
+    364,
+    166
+   ],
+   "sway": 3.9499999999999997,
+   "period": 109
+  },
+  {
+   "image": "far8",
+   "at": [
+    399,
+    211
+   ],
+   "sway": 2.9,
+   "period": 116
+  },
+  {
+   "image": "far9",
+   "at": [
+    418,
+    144
+   ],
+   "sway": 5.35,
+   "period": 123
+  },
+  {
+   "image": "far10",
+   "at": [
+    455,
+    195
+   ],
+   "sway": 3.5999999999999996,
+   "period": 130
+  },
+  {
+   "image": "far11",
+   "at": [
+    62,
+    228
+   ],
+   "sway": 2.55,
+   "period": 137
+  },
+  {
+   "image": "far12",
+   "at": [
+    274,
+    228
+   ],
+   "sway": 2.55,
+   "period": 144
+  },
+  {
+   "image": "far13",
+   "at": [
+    436,
+    230
+   ],
+   "sway": 2.55,
+   "period": 151
+  },
+  {
+   "image": "far14",
+   "at": [
+    208,
+    224
+   ],
+   "sway": 2.55,
+   "period": 158
+  },
+  {
+   "image": "far15",
+   "at": [
+    63,
+    101
+   ],
+   "sway": 3.5999999999999996,
+   "period": 165
+  },
+  {
+   "image": "far16",
+   "at": [
+    344,
+    94
+   ],
+   "sway": 3.9499999999999997,
+   "period": 172
+  },
+  {
+   "image": "far17",
+   "at": [
+    184,
+    84
+   ],
+   "sway": 3.25,
+   "period": 179
+  }
+ ],
+ "scene": "balloon",
+ "pigeons": [
+  384,
+  412,
+  3
+ ],
+ "mascot": {
+  "layer": "air",
+  "frames": 2,
+  "fps": 3,
+  "y": 214,
+  "speed": 16,
+  "bob": 3
+ },
+ "country": "튀르키예",
+ "countryEn": "TURKIYE"
+}

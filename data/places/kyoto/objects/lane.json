@@ -1,0 +1,63 @@
+{
+ "id": "lane",
+ "slots": [
+  {
+   "x": 318,
+   "y": -4,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "tea",
+    "read"
+   ]
+  },
+  {
+   "x": 334,
+   "y": -4,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "tea",
+    "read",
+    "nap"
+   ]
+  },
+  {
+   "x": 30,
+   "y": 0,
+   "facing": 1,
+   "indoor": true,
+   "actions": [
+    "craft"
+   ]
+  },
+  {
+   "x": 88,
+   "y": 0,
+   "facing": 1,
+   "indoor": true,
+   "actions": [
+    "gaze",
+    "browse"
+   ]
+  },
+  {
+   "x": 390,
+   "y": 0,
+   "facing": -1,
+   "indoor": true,
+   "actions": [
+    "read",
+    "browse"
+   ]
+  },
+  {
+   "x": 180,
+   "y": 0,
+   "facing": 1,
+   "actions": [
+    "puddle"
+   ]
+  }
+ ]
+}

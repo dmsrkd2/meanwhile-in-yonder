@@ -1,0 +1,7 @@
+{
+  "id": "clothesline",
+  "sprite": {"image": "clothesline", "at": [0, -16]},
+  "off": {"image": "clothesline_off", "at": [0, -16]},
+  "toggles": true,
+  "slots": [{"x": 12, "y": 0, "facing": 1, "actions": ["laundry"]}]
+}

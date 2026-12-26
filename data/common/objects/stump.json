@@ -1,0 +1,5 @@
+{
+  "id": "stump",
+  "sprite": {"image": "stump", "at": [0, -10]},
+  "slots": [{"x": -6, "y": 0, "facing": 1, "actions": ["chop"]}]
+}

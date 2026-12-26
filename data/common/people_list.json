@@ -1,0 +1,709 @@
+{
+ "people": [
+  {
+   "id": "red",
+   "row": 0,
+   "arrives": 1,
+   "likes": {
+    "read": 2.2,
+    "warm": 1.8,
+    "gaze": 1.2,
+    "stroll": 1.2
+   },
+   "late": 1,
+   "habits": [
+    "gives_scarf",
+    "daily_snowball",
+    "has_dog",
+    "loses_hat"
+   ]
+  },
+  {
+   "id": "long",
+   "row": 2,
+   "arrives": 7,
+   "likes": {
+    "read": 2.6,
+    "craft": 1.7,
+    "laundry": 2,
+    "shovel": 0.8,
+    "warm": 0.8
+   },
+   "late": 2,
+   "habits": [
+    "indoor_reader"
+   ]
+  },
+  {
+   "id": "beard",
+   "row": 3,
+   "arrives": 20,
+   "likes": {
+    "guitar": 3,
+    "warm": 1.4,
+    "doze": 2.2,
+    "chop": 1.3,
+    "shovel": 1.1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "kid",
+   "row": 6,
+   "arrives": 35,
+   "likes": {
+    "play": 6,
+    "dance": 1.6,
+    "read": 0.3,
+    "craft": 0.4,
+    "fish": 0.4,
+    "doze": 0.4,
+    "chop": 0,
+    "laundry": 0.3
+   },
+   "late": 0,
+   "speed": 24,
+   "habits": [
+    "small"
+   ]
+  },
+  {
+   "id": "gnome",
+   "row": 7,
+   "arrives": 50,
+   "likes": {
+    "fish": 3,
+    "gaze": 1.5,
+    "chop": 1.4,
+    "play": 0.3,
+    "doze": 0.3
+   },
+   "late": 3,
+   "habits": []
+  },
+  {
+   "id": "traveler",
+   "row": 10,
+   "likes": {
+    "gaze": 2.5,
+    "stroll": 3,
+    "ride": 3,
+    "read": 1.5,
+    "warm": 1.2,
+    "craft": 0.1,
+    "sled": 3,
+    "tea": 2.2,
+    "puddle": 0.6,
+    "guitar": 0,
+    "play": 0.8,
+    "dance": 0.5,
+    "browse": 1.8,
+    "sweep": 0.4,
+    "pick": 0.5,
+    "nap": 0.6,
+    "romp": 0.5,
+    "laundry": 0.1,
+    "fish": 0.5,
+    "board": 2.4,
+    "carousel": 2.4,
+    "skate": 1.6,
+    "shelter": 2,
+    "smell": 1.4
+   },
+   "late": 0,
+   "habits": [
+    "has_dog",
+    "loses_hat"
+   ]
+  },
+  {
+   "id": "gondolier",
+   "row": 5,
+   "likes": {
+    "row": 40,
+    "warm": 0.6
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "brim",
+   "row": 1,
+   "likes": {
+    "gaze": 2,
+    "stroll": 2.5,
+    "read": 1.4,
+    "craft": 0.1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "goggles",
+   "row": 4,
+   "likes": {
+    "craft": 5,
+    "warm": 1,
+    "dance": 0.4
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "phones",
+   "row": 8,
+   "likes": {
+    "dance": 2,
+    "read": 1.4,
+    "ride": 1.5,
+    "craft": 0.2
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "bun",
+   "row": 9,
+   "likes": {
+    "guitar": 3,
+    "read": 1.5,
+    "warm": 1.2,
+    "craft": 0.2
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "pass_hat",
+   "row": 11,
+   "likes": {},
+   "late": 0,
+   "habits": [
+    "passer"
+   ],
+   "speed": 11
+  },
+  {
+   "id": "pass_long",
+   "row": 12,
+   "likes": {},
+   "late": 0,
+   "habits": [
+    "passer"
+   ],
+   "speed": 13
+  },
+  {
+   "id": "pass_bun",
+   "row": 13,
+   "likes": {},
+   "late": 0,
+   "habits": [
+    "passer"
+   ],
+   "speed": 12
+  },
+  {
+   "id": "alp_girl",
+   "row": 14,
+   "likes": {
+    "sled": 2.6,
+    "dance": 1.6,
+    "warm": 1.2,
+    "gaze": 1.3,
+    "read": 0.8,
+    "play": 0.8
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "alp_man",
+   "row": 15,
+   "likes": {
+    "guitar": 3,
+    "warm": 1.4,
+    "doze": 1.8,
+    "read": 1.2,
+    "sled": 0.3,
+    "play": 0.1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "alp_kid",
+   "row": 16,
+   "likes": {
+    "play": 5,
+    "sled": 4,
+    "warm": 0.6,
+    "read": 0.2,
+    "doze": 0.4
+   },
+   "late": 0,
+   "habits": [
+    "small"
+   ],
+   "speed": 22
+  },
+  {
+   "id": "kyo_lady",
+   "row": 17,
+   "likes": {
+    "tea": 2,
+    "read": 1.6,
+    "gaze": 1.6,
+    "stroll": 1.6,
+    "craft": 0.3,
+    "puddle": 0
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "kyo_man",
+   "row": 18,
+   "likes": {
+    "craft": 4,
+    "tea": 1.6,
+    "read": 1,
+    "stroll": 1,
+    "puddle": 0
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "kyo_kid",
+   "row": 19,
+   "likes": {
+    "puddle": 6,
+    "stroll": 1.6,
+    "read": 0.3,
+    "craft": 0.2,
+    "tea": 0.5
+   },
+   "late": 0,
+   "habits": [
+    "small"
+   ],
+   "speed": 20
+  },
+  {
+   "id": "buk_granny",
+   "row": 20,
+   "likes": {
+    "sweep": 2.4,
+    "tea": 2,
+    "nap": 1,
+    "pick": 0.8,
+    "read": 0.6,
+    "gaze": 0.8
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "buk_man",
+   "row": 21,
+   "likes": {
+    "read": 2.4,
+    "tea": 2,
+    "pick": 1.6,
+    "stroll": 1.6,
+    "sweep": 0.6
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "buk_kid",
+   "row": 22,
+   "likes": {
+    "romp": 6,
+    "stroll": 1.6,
+    "pick": 1,
+    "read": 0.3,
+    "tea": 0.4,
+    "sweep": 0.4
+   },
+   "late": 0,
+   "habits": [
+    "small"
+   ],
+   "speed": 21
+  },
+  {
+   "id": "pass_gat",
+   "row": 23,
+   "likes": {},
+   "late": 0,
+   "habits": [
+    "passer"
+   ],
+   "speed": 10
+  },
+  {
+   "id": "pass_hanbok",
+   "row": 24,
+   "likes": {},
+   "late": 0,
+   "habits": [
+    "passer"
+   ],
+   "speed": 11
+  },
+  {
+   "id": "san_fisher",
+   "row": 25,
+   "likes": {
+    "fish": 6,
+    "nap": 1.2,
+    "tea": 0.8,
+    "laundry": 0,
+    "read": 0.3
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "san_granny",
+   "row": 26,
+   "likes": {
+    "laundry": 4,
+    "tea": 1.6,
+    "nap": 1.2,
+    "fish": 0,
+    "gaze": 1.2
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "san_girl",
+   "row": 27,
+   "likes": {
+    "read": 2,
+    "gaze": 2,
+    "stroll": 2,
+    "tea": 1.4,
+    "laundry": 1,
+    "fish": 0.2
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "par_painter",
+   "row": 28,
+   "likes": {
+    "paint": 9,
+    "tea": 1,
+    "browse": 0.6,
+    "gaze": 0.8
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "par_lady",
+   "row": 29,
+   "likes": {
+    "tea": 2,
+    "browse": 2.4,
+    "read": 1.6,
+    "stroll": 1.6
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "par_waiter",
+   "row": 30,
+   "likes": {
+    "guitar": 2.4,
+    "tea": 1,
+    "browse": 1,
+    "gaze": 1.2,
+    "stroll": 1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "date_a",
+   "row": 31,
+   "likes": {},
+   "late": 0,
+   "habits": [
+    "passer"
+   ]
+  },
+  {
+   "id": "date_b",
+   "row": 32,
+   "likes": {},
+   "late": 0,
+   "habits": [
+    "passer"
+   ]
+  },
+  {
+   "id": "ny_girl",
+   "row": 33,
+   "arrives": 1,
+   "likes": {
+    "dance": 2.4,
+    "read": 1.4,
+    "carousel": 2,
+    "gaze": 1.4
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "ny_man",
+   "row": 34,
+   "arrives": 1,
+   "likes": {
+    "read": 2.4,
+    "nap": 1.4,
+    "gaze": 1.6,
+    "stroll": 2,
+    "dance": 0.1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "ny_player",
+   "row": 35,
+   "arrives": 1,
+   "likes": {
+    "guitar": 8,
+    "read": 0.8,
+    "gaze": 1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "hk_lady",
+   "row": 36,
+   "arrives": 1,
+   "likes": {
+    "tea": 2.4,
+    "stroll": 2,
+    "gaze": 1.4,
+    "browse": 1.6,
+    "board": 1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "hk_man",
+   "row": 37,
+   "arrives": 1,
+   "likes": {
+    "read": 2,
+    "tea": 2,
+    "browse": 1.6,
+    "guitar": 0,
+    "stroll": 1.4
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "hk_kid",
+   "row": 38,
+   "arrives": 1,
+   "likes": {
+    "dance": 2,
+    "board": 3,
+    "browse": 1.4,
+    "stroll": 2,
+    "read": 0.3
+   },
+   "late": 0,
+   "habits": [
+    "small"
+   ]
+  },
+  {
+   "id": "ice_man",
+   "row": 39,
+   "arrives": 1,
+   "likes": {
+    "guitar": 3,
+    "warm": 1.6,
+    "skate": 0.5,
+    "read": 1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "ice_girl",
+   "row": 40,
+   "arrives": 1,
+   "likes": {
+    "skate": 3,
+    "warm": 1.2,
+    "gaze": 1.4,
+    "read": 1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "ice_kid",
+   "row": 41,
+   "arrives": 1,
+   "likes": {
+    "skate": 5,
+    "dance": 1.6,
+    "warm": 0.6
+   },
+   "late": 0,
+   "habits": [
+    "small"
+   ]
+  },
+  {
+   "id": "cap_man",
+   "row": 9,
+   "arrives": 1,
+   "likes": {
+    "guitar": 4,
+    "tea": 2,
+    "nap": 1,
+    "gaze": 1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "cap_lady",
+   "row": 2,
+   "arrives": 1,
+   "likes": {
+    "tea": 3,
+    "read": 2,
+    "gaze": 1.4,
+    "board": 1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "cap_kid",
+   "row": 6,
+   "arrives": 1,
+   "likes": {
+    "gaze": 2,
+    "stroll": 2,
+    "board": 3,
+    "tea": 0.6
+   },
+   "late": 0,
+   "habits": [
+    "small"
+   ],
+   "speed": 21
+  },
+  {
+   "id": "nl_girl",
+   "row": 14,
+   "arrives": 1,
+   "likes": {
+    "smell": 4,
+    "read": 1.4,
+    "dance": 1.4,
+    "stroll": 1.6,
+    "board": 1
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "nl_man",
+   "row": 3,
+   "arrives": 1,
+   "likes": {
+    "nap": 2.4,
+    "guitar": 2,
+    "read": 1.4,
+    "smell": 0.6
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "nl_kid",
+   "row": 16,
+   "arrives": 1,
+   "likes": {
+    "dance": 3,
+    "smell": 2,
+    "stroll": 2,
+    "board": 1.6,
+    "read": 0.3
+   },
+   "late": 0,
+   "habits": [
+    "small"
+   ],
+   "speed": 21
+  },
+  {
+   "id": "lon_lady",
+   "row": 1,
+   "arrives": 1,
+   "likes": {
+    "browse": 3,
+    "stroll": 2,
+    "tea": 1.6,
+    "read": 1.2,
+    "puddle": 0,
+    "shelter": 0.8
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "lon_man",
+   "row": 8,
+   "arrives": 1,
+   "likes": {
+    "guitar": 6,
+    "gaze": 1.6,
+    "read": 1.4,
+    "puddle": 0,
+    "shelter": 0.8
+   },
+   "late": 0,
+   "habits": []
+  },
+  {
+   "id": "lon_kid",
+   "row": 6,
+   "arrives": 1,
+   "likes": {
+    "puddle": 7,
+    "stroll": 2,
+    "dance": 1.4,
+    "read": 0.3,
+    "shelter": 0.4
+   },
+   "late": 0,
+   "habits": [
+    "small"
+   ],
+   "speed": 21
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "phonebox",
+ "slots": [
+  {
+   "x": 4,
+   "y": -2,
+   "facing": 1,
+   "indoor": true,
+   "actions": [
+    "shelter"
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "fog",
+   "at": [
+    3,
+    -28
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{
+  "id": "field",
+  "slots": [{"x": 0, "y": 0, "spread": 80, "actions": ["shovel", "play", "gaze"]}]
+}

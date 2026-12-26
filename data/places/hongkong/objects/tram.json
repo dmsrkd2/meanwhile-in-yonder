@@ -1,0 +1,51 @@
+{
+ "id": "tram",
+ "layer": "street",
+ "sprite": {
+  "image": "tram",
+  "at": [
+   0,
+   -56
+  ]
+ },
+ "motion": {
+  "travel": 36,
+  "stopMin": 11,
+  "stopMax": 18,
+  "awayMin": 14,
+  "awayMax": 45,
+  "driver": false
+ },
+ "deck": [
+  2,
+  50,
+  -45,
+  20
+ ],
+ "width": 58,
+ "slots": [
+  {
+   "x": 32,
+   "y": 0,
+   "actions": [
+    "board"
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "spark",
+   "at": [
+    20,
+    -56
+   ]
+  },
+  {
+   "kind": "headlight",
+   "at": [
+    60,
+    -10
+   ]
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "id": "forest",
+ "name": "욘더",
+ "nameEn": "YONDER",
+ "cake": 241,
+ "floor": 300,
+ "home": true,
+ "sleeps": true,
+ "times": [
+  "dawn",
+  "day",
+  "dusk",
+  "night"
+ ],
+ "people": [
+  "red",
+  "long",
+  "beard",
+  "kid",
+  "gnome"
+ ],
+ "objects": [
+  {
+   "use": "stump",
+   "x": 50
+  },
+  {
+   "use": "cabin",
+   "x": 70
+  },
+  {
+   "use": "shed",
+   "x": 128
+  },
+  {
+   "use": "lamp",
+   "x": 190
+  },
+  {
+   "use": "bench",
+   "x": 202
+  },
+  {
+   "use": "campfire",
+   "x": 236
+  },
+  {
+   "use": "bench",
+   "x": 250,
+   "flip": true
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "field",
+   "x": 288
+  },
+  {
+   "use": "lamp",
+   "x": 330
+  },
+  {
+   "use": "clothesline",
+   "x": 342
+  },
+  {
+   "use": "path",
+   "x": 30
+  },
+  {
+   "use": "pond",
+   "x": 425
+  },
+  {
+   "use": "woodpile",
+   "x": 167
+  },
+  {
+   "use": "lanterns",
+   "x": 384
+  },
+  {
+   "use": "doghouse",
+   "x": 22
+  }
+ ],
+ "snow": {
+  "open": 15,
+  "zones": [
+   [
+    40,
+    186,
+    0.93
+   ],
+   [
+    192,
+    282,
+    1.0
+   ],
+   [
+    396,
+    450,
+    0.96
+   ]
+  ],
+  "fade": 16,
+  "depth": 10,
+  "pile": [
+   304,
+   328
+  ],
+  "clear": [
+   284,
+   384
+  ]
+ },
+ "light": {
+  "dawn": 0.6,
+  "day": 0.85,
+  "dusk": 0.72,
+  "night": 1
+ },
+ "ground": {
+  "night": {
+   "top": [
+    "c8d0ea",
+    "ffe2cc"
+   ],
+   "mid": [
+    "8f99c2",
+    "e2b0a4"
+   ],
+   "low": [
+    "7a84b0",
+    "be949e"
+   ],
+   "ball": [
+    "96a2cc",
+    "bac5e4",
+    "dee5f5",
+    "f4f7ff"
+   ],
+   "ballWarm": [
+    "c496a0",
+    "e8c8ba",
+    "ffecd6",
+    "fffaee"
+   ]
+  },
+  "dusk": {
+   "top": [
+    "f0d2cc",
+    "ffe2cc"
+   ],
+   "mid": [
+    "b894ae",
+    "e2b0a4"
+   ],
+   "low": [
+    "9678a0",
+    "be949e"
+   ],
+   "ball": [
+    "a88aa8",
+    "d0b0c0",
+    "f0dcdc",
+    "fff4f0"
+   ],
+   "ballWarm": [
+    "c496a0",
+    "e8c8ba",
+    "ffecd6",
+    "fffaee"
+   ]
+  },
+  "day": {
+   "top": [
+    "e6eaef",
+    "fbeee0"
+   ],
+   "mid": [
+    "b9c3d0",
+    "dccdc2"
+   ],
+   "low": [
+    "a2aebd",
+    "bfb6b4"
+   ],
+   "ball": [
+    "9aa6b8",
+    "c0c9d5",
+    "e4e8ee",
+    "fafbfd"
+   ],
+   "ballWarm": [
+    "b8a8a4",
+    "d8ccc4",
+    "f4ebe2",
+    "fffaf4"
+   ]
+  },
+  "dawn": {
+   "top": [
+    "f4e0e4",
+    "ffeadc"
+   ],
+   "mid": [
+    "c8b6cc",
+    "e4c4bc"
+   ],
+   "low": [
+    "a698bc",
+    "c4a4ac"
+   ],
+   "ball": [
+    "a294ba",
+    "ccbcd0",
+    "f0e0e6",
+    "fffaf8"
+   ],
+   "ballWarm": [
+    "c4a0a4",
+    "e6ccc4",
+    "ffeee2",
+    "fffaf4"
+   ]
+  }
+ },
+ "track": [
+  [
+   0,
+   242
+  ],
+  [
+   20,
+   239
+  ],
+  [
+   40,
+   238
+  ],
+  [
+   60,
+   239
+  ],
+  [
+   80,
+   242
+  ],
+  [
+   100,
+   246
+  ],
+  [
+   120,
+   248
+  ],
+  [
+   140,
+   250
+  ],
+  [
+   180,
+   250
+  ],
+  [
+   200,
+   252
+  ],
+  [
+   220,
+   256
+  ],
+  [
+   240,
+   260
+  ],
+  [
+   260,
+   264
+  ],
+  [
+   280,
+   265
+  ],
+  [
+   300,
+   264
+  ],
+  [
+   320,
+   262
+  ],
+  [
+   340,
+   259
+  ],
+  [
+   360,
+   257
+  ],
+  [
+   380,
+   256
+  ],
+  [
+   420,
+   256
+  ],
+  [
+   440,
+   253
+  ],
+  [
+   460,
+   249
+  ],
+  [
+   480,
+   244
+  ]
+ ],
+ "eggs": {
+  "train": true,
+  "fox": {
+   "from": 452,
+   "to": 286
+  },
+  "trees": [
+   [
+    12,
+    62
+   ],
+   [
+    34,
+    46
+   ],
+   [
+    466,
+    64
+   ],
+   [
+    440,
+    44
+   ]
+  ],
+  "sunrise": [
+   262,
+   268
+  ],
+  "star": true
+ },
+ "surface": "snow",
+ "scene": "doze",
+ "movers": [
+  {
+   "image": "guest",
+   "layer": "walk",
+   "speed": 7,
+   "every": [
+    900,
+    900
+   ],
+   "frames": 2,
+   "rare": true,
+   "label": "HEDGEHOGS"
+  }
+ ],
+ "galaxy": true,
+ "moon": [
+  392,
+  118,
+  9
+ ],
+ "mascot": {
+  "layer": "walk",
+  "frames": 5,
+  "fps": 1,
+  "speed": 13,
+  "stop": 255,
+  "stay": 600,
+  "from": "right",
+  "last": true,
+  "seat": 297
+ },
+ "country": "우리 마을",
+ "countryEn": "HOME"
+}

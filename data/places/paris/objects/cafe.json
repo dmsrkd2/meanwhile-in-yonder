@@ -1,0 +1,33 @@
+{
+  "id": "cafe",
+  "sprite": {
+    "image": "cafe",
+    "at": [
+      -1,
+      -9
+    ]
+  },
+  "width": 28,
+  "slots": [
+    {
+      "x": 0,
+      "y": -2,
+      "facing": 1,
+      "seat": true,
+      "actions": [
+        "tea",
+        "read"
+      ]
+    },
+    {
+      "x": 20,
+      "y": -2,
+      "facing": -1,
+      "seat": true,
+      "actions": [
+        "tea",
+        "read"
+      ]
+    }
+  ]
+}

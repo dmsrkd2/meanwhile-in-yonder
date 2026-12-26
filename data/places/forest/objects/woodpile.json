@@ -1,0 +1,14 @@
+{
+ "id": "woodpile",
+ "sprite": {
+  "image": "woodpile",
+  "at": [
+   0,
+   -10
+  ]
+ },
+ "tags": [
+  "wood"
+ ],
+ "width": 15
+}

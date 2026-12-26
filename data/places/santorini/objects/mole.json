@@ -1,0 +1,14 @@
+{
+  "id": "mole",
+  "slots": [
+    {
+      "x": 0,
+      "y": -1,
+      "facing": 1,
+      "seat": true,
+      "actions": [
+        "fish"
+      ]
+    }
+  ]
+}

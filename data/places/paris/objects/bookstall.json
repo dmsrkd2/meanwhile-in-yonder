@@ -1,0 +1,29 @@
+{
+  "id": "bookstall",
+  "sprite": {
+    "image": "bookstall",
+    "at": [
+      0,
+      -17
+    ]
+  },
+  "width": 34,
+  "slots": [
+    {
+      "x": 5,
+      "y": 0,
+      "facing": 1,
+      "actions": [
+        "browse"
+      ]
+    },
+    {
+      "x": 20,
+      "y": 0,
+      "facing": -1,
+      "actions": [
+        "browse"
+      ]
+    }
+  ]
+}

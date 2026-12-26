@@ -1,0 +1,150 @@
+{
+ "id": "swiss",
+ "name": "체르마트",
+ "nameEn": "ZERMATT",
+ "cake": 241,
+ "opens": 6,
+ "floor": 300,
+ "surface": "snow",
+ "times": [
+  "dawn"
+ ],
+ "people": [
+  "traveler",
+  "alp_girl",
+  "alp_man",
+  "alp_kid"
+ ],
+ "objects": [
+  {
+   "use": "lamp",
+   "x": 192
+  },
+  {
+   "use": "lamp",
+   "x": 276
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "bench",
+   "x": 202
+  },
+  {
+   "use": "campfire",
+   "x": 236
+  },
+  {
+   "use": "bench",
+   "x": 250,
+   "flip": true
+  },
+  {
+   "use": "sled",
+   "x": 388
+  },
+  {
+   "use": "field",
+   "x": 398
+  },
+  {
+   "use": "path",
+   "x": 20
+  }
+ ],
+ "bumps": [
+  {
+   "from": 330,
+   "to": 452,
+   "rise": 16
+  }
+ ],
+ "snow": {
+  "open": 11,
+  "zones": [
+   [
+    -20,
+    212,
+    0.55
+   ],
+   [
+    212,
+    290,
+    1.0
+   ]
+  ],
+  "fade": 16,
+  "depth": 7
+ },
+ "light": {
+  "dawn": 0.5
+ },
+ "ground": {
+  "dawn": {
+   "top": [
+    "fcf0f2",
+    "ffeadc"
+   ],
+   "mid": [
+    "d4d0ea",
+    "e8ccc8"
+   ],
+   "low": [
+    "c0bfe0",
+    "d4b4bc"
+   ],
+   "ball": [
+    "a294ba",
+    "ccbcd0",
+    "f0e0e6",
+    "fffaf8"
+   ],
+   "ballWarm": [
+    "c4a0a4",
+    "e6ccc4",
+    "ffeee2",
+    "fffaf4"
+   ]
+  }
+ },
+ "rail": {
+  "image": "train",
+  "y": 269,
+  "speed": 40,
+  "every": [
+   35,
+   120
+  ]
+ },
+ "eggs": {},
+ "scene": "roll",
+ "movers": [
+  {
+   "image": "guest",
+   "layer": "walk",
+   "speed": 9,
+   "every": [
+    900,
+    900
+   ],
+   "frames": 2,
+   "rare": true,
+   "label": "ST BERNARD"
+  }
+ ],
+ "hour": 7.4,
+ "mascot": {
+  "layer": "walk",
+  "frames": 2,
+  "fps": 1,
+  "speed": 9,
+  "stop": 150,
+  "stay": 60,
+  "from": "left",
+  "notes": true
+ },
+ "country": "스위스",
+ "countryEn": "SWITZERLAND"
+}

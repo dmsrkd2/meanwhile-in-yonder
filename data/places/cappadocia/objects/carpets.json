@@ -1,0 +1,58 @@
+{
+ "id": "carpets",
+ "slots": [
+  {
+   "x": 4,
+   "y": -2,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "tea",
+    "read"
+   ]
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "facing": -1,
+   "seat": true,
+   "actions": [
+    "tea",
+    "read",
+    "nap"
+   ]
+  },
+  {
+   "x": 48,
+   "y": -2,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "guitar",
+    "read",
+    "nap"
+   ]
+  },
+  {
+   "x": 184,
+   "y": -2,
+   "facing": 1,
+   "seat": true,
+   "actions": [
+    "tea",
+    "read"
+   ]
+  },
+  {
+   "x": 200,
+   "y": -2,
+   "facing": -1,
+   "seat": true,
+   "actions": [
+    "tea",
+    "nap",
+    "guitar"
+   ]
+  }
+ ]
+}

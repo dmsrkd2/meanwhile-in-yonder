@@ -1,0 +1,128 @@
+{
+ "id": "london",
+ "name": "런던",
+ "nameEn": "LONDON",
+ "cake": 300,
+ "opens": 16,
+ "floor": 300,
+ "surface": "wet",
+ "snow": false,
+ "hour": 15,
+ "times": [
+  "day"
+ ],
+ "people": [
+  "traveler",
+  "lon_lady",
+  "lon_man",
+  "lon_kid"
+ ],
+ "passers": {
+  "people": [
+   "pass_hat",
+   "pass_long",
+   "pass_bun"
+  ],
+  "every": [
+   9,
+   30
+  ]
+ },
+ "light": {
+  "day": 0.4
+ },
+ "rain": true,
+ "raincoat": true,
+ "wetStreet": true,
+ "water": {
+  "y": 302,
+  "tint": "747a86"
+ },
+ "mirror": 0.5,
+ "objects": [
+  {
+   "use": "street",
+   "x": 0
+  },
+  {
+   "use": "phonebox",
+   "x": 88
+  },
+  {
+   "use": "signpost",
+   "x": 286
+  },
+  {
+   "use": "path",
+   "x": 80
+  }
+ ],
+ "dial": [
+  374,
+  188,
+  6
+ ],
+ "wheel": [
+  132,
+  194,
+  55,
+  24,
+  170
+ ],
+ "movers": [
+  {
+   "image": "bus",
+   "layer": "far",
+   "y": 240,
+   "speed": 13,
+   "every": [
+    3,
+    25
+   ]
+  },
+  {
+   "image": "bus",
+   "layer": "far",
+   "y": 240,
+   "speed": 11,
+   "every": [
+    20,
+    70
+   ]
+  },
+  {
+   "image": "cab",
+   "layer": "far",
+   "y": 239,
+   "speed": 19,
+   "every": [
+    5,
+    30
+   ]
+  },
+  {
+   "image": "tug",
+   "layer": "far",
+   "y": 282,
+   "speed": 5,
+   "every": [
+    15,
+    90
+   ],
+   "bob": 0.6
+  }
+ ],
+ "scene": "gust,shelter",
+ "mascot": {
+  "layer": "walk",
+  "frames": 2,
+  "fps": 2,
+  "speed": 10,
+  "stop": 44,
+  "stay": 60,
+  "from": "right",
+  "still": true
+ },
+ "country": "영국",
+ "countryEn": "ENGLAND"
+}

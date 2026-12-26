@@ -1,0 +1,9 @@
+{
+  "id": "shed",
+  "sprite": {"image": "shed", "at": [-3, -25]},
+  "glow": {"image": "shed_glow", "at": [19, -18]},
+  "lights": [[19, -12, 34, 0.8]],
+  "off": {"image": "shed_off", "at": [-3, -25]},
+  "lightsOut": 1,
+  "slots": [{"x": 10, "y": 0, "facing": 1, "indoor": true, "actions": ["craft"]}]
+}

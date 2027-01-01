@@ -36,9 +36,9 @@ The village has a bedtime, and you choose the time. When it comes, everyone goes
 
 ## Running the app
 
-The app runs on Windows 10 and Windows 11. A Microsoft Store version is planned.
+The app runs on Windows 10 and Windows 11. You can get it for free from the [Microsoft Store](https://apps.microsoft.com/detail/9nqqkk4srbtc).
 
-Until then, you can build the app yourself. You do not have to install anything, because Windows already includes the compiler.
+You can also build the app yourself. You do not have to install anything, because Windows already includes the compiler.
 
 1. Download this repository.
 2. Double-click `build.bat`.
